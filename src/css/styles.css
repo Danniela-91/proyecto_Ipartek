@@ -128,10 +128,11 @@ section {
   flex-direction: column;
   align-items: center;
   color: rgba(2, 2, 2, 0.87);
-  /* background-color: rgba(217, 225, 225, 0.66); */
-
+  background-color: rgba(138, 139, 139, 0.66);
   line-height: 25px;
-  border: 2px solid rgba(142, 138, 138, 0.689);
+
+  
+  border: 2px solid rgba(147, 146, 146, 0.689);
   border-radius: 15px;
   padding: 10px;
   padding-bottom: 15px;
